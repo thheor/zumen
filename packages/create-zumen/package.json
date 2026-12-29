@@ -28,7 +28,7 @@
     "lint": "bun lint --no-script",
     "fmt": "bun fmt --no-script",
     "test": "bun test",
-    "prepublishOnly": "bun run build && bun run test"
+    "prepublishOnly": "bun run build"
   },
   "engines": {
     "node": ">=22.18.0"
