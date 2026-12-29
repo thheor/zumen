@@ -1,6 +1,6 @@
 {
   "name": "create-zumen",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Scaffold Express, Elysia, or Turborepo TypeScript starters with npm, pnpm, or bun",
   "author": "thheor",
   "type": "module",
